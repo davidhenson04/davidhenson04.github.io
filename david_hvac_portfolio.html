@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="David Henson — HVAC Design Engineer portfolio, experience, skills and projects.">
+<title>David Henson | HVAC Design Engineer</title>
+<style>
+:root{--navy:#10243a;--blue:#1677c8;--cyan:#22b8cf;--ink:#172536;--muted:#617184;--bg:#f4f7fb;--white:#fff;--line:#e2e9f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;color:var(--navy);letter-spacing:.2px}.brand span{color:var(--blue)}
+.links{display:flex;gap:23px;font-size:14px;color:#405268}.links a:hover{color:var(--blue)}
+.hero{background:linear-gradient(125deg,#10243a 0%,#123d61 65%,#126d91 100%);color:white;padding:88px 0 82px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #ffffff22;border-radius:50%;right:-110px;top:-190px;box-shadow:0 0 0 45px #ffffff0b,0 0 0 90px #ffffff08}
+.kicker{color:#8fe6f2;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.08;margin:14px 0 16px;max-width:760px}
+.hero p{font-size:18px;color:#d5e4ef;max-width:690px;margin:0 0 28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:700;font-size:14px;background:var(--cyan);color:#08263b}.btn.alt{background:transparent;border:1px solid #ffffff80;color:white}
+.hero-meta{display:flex;gap:25px;flex-wrap:wrap;margin-top:35px;color:#d5e4ef;font-size:13px}
+section{padding:68px 0}.section-head{margin-bottom:28px}.eyebrow{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:1.7px;text-transform:uppercase}
+h2{font-size:30px;color:var(--navy);margin:5px 0 8px;line-height:1.2}.intro{color:var(--muted);max-width:720px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:13px;padding:23px;box-shadow:0 8px 24px #18344d08}
+.card h3{margin:0 0 8px;color:var(--navy);font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}.icon{width:38px;height:38px;border-radius:10px;background:#e8f5fc;color:var(--blue);display:grid;place-items:center;font-weight:800;margin-bottom:15px}
+.about{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:start}.about-copy{font-size:15px;color:#536477}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px}.fact strong{display:block;color:var(--navy);font-size:19px}.fact span{font-size:12px;color:var(--muted)}
+.skills{display:flex;flex-wrap:wrap;gap:10px}.tag{background:#eaf2f9;border:1px solid #dce8f3;color:#234663;padding:8px 12px;border-radius:999px;font-size:13px;font-weight:600}
+.timeline{border-left:2px solid #cfe0ef;margin-left:8px;padding-left:24px}.role{position:relative;padding:0 0 25px}.role:before{content:"";position:absolute;left:-32px;top:7px;width:12px;height:12px;background:var(--blue);border:3px solid white;border-radius:50%;box-shadow:0 0 0 1px #b8d2e8}.role h3{margin:0;color:var(--navy);font-size:17px}.role .meta{font-size:13px;color:var(--blue);font-weight:700}.role p{margin:5px 0 0;color:var(--muted);font-size:14px}
+.project{min-height:175px}.project .type{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.contact{background:var(--navy);color:white}.contact h2{color:white}.contact .intro{color:#c3d2df}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:25px}.contact-item{border:1px solid #ffffff26;border-radius:10px;padding:17px}.contact-item span{display:block;color:#9fb6c9;font-size:12px;text-transform:uppercase;letter-spacing:1px}.contact-item strong{font-size:15px;overflow-wrap:anywhere}
+footer{padding:20px 0;text-align:center;color:#7b8b9c;font-size:12px}
+@media(max-width:760px){.links{gap:12px;font-size:12px}.links a:nth-child(2),.links a:nth-child(3){display:none}.hero{padding:65px 0}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.hero-meta{gap:12px;flex-direction:column}.links a:nth-child(4){display:none}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">DAVID<span>.</span></a>
+<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="kicker">HVAC Design Engineer · Oil &amp; Gas</div>
+<h1>David Henson</h1>
+<p>HVAC design and drafting professional with experience supporting industrial, oil &amp; gas, commercial and residential projects. Focused on practical, coordinated HVAC drawings and engineering deliverables.</p>
+<div class="actions"><a class="btn" href="#contact">Contact Me</a><a class="btn alt" href="#experience">View Experience</a></div>
+<div class="hero-meta"><span>10 years overall experience</span><span>Diploma in Mechanical Engineering</span><span>Based in India · Open to Middle East opportunities</span></div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+<div><div class="section-head"><div class="eyebrow">Profile</div><h2>About Me</h2></div>
+<p class="about-copy">I am a Diploma Mechanical Engineer working in HVAC design and drafting, with project exposure across oil &amp; gas, industrial, commercial and residential environments. My work has included HVAC drafting, site coordination, material quantity activities and drawing updates. I am developing my capabilities in Revit MEP and AVEVA E3D alongside my AutoCAD experience.</p>
+<p class="about-copy">I value accurate drawings, clear coordination and continuous technical learning. I am interested in HVAC Design Engineer and HVAC Designer opportunities, including opportunities in the Middle East.</p></div>
+<div class="facts">
+<div class="fact"><strong>10 Years</strong><span>Overall experience</span></div>
+<div class="fact"><strong>4.5 Years</strong><span>HVAC design / drafting-related experience</span></div>
+<div class="fact"><strong>2016</strong><span>Mechanical Engineering Diploma</span></div>
+<div class="fact"><strong>92%</strong><span>Diploma result</span></div>
+</div>
+</div></section>
+
+<section id="skills" style="background:#fff"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Technical strengths</div><h2>Skills &amp; Tools</h2><p class="intro">Core areas and software used or currently being developed.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">01</div><h3>HVAC Design &amp; Drafting</h3><p>HVAC ducting and piping layouts, equipment layouts, plant room drawings, drawing revisions and coordination.</p></div>
+<div class="card"><div class="icon">02</div><h3>HVAC Systems</h3><p>Chilled-water systems, VRF, chiller and DX system fundamentals, ductwork and air distribution.</p></div>
+<div class="card"><div class="icon">03</div><h3>Engineering Deliverables</h3><p>Material quantity activities, site coordination, equipment schedules and design drawing updates.</p></div>
+</div>
+<div style="margin-top:25px" class="skills">
+<span class="tag">AutoCAD</span><span class="tag">Revit MEP · Learning</span><span class="tag">AVEVA E3D · Learning</span><span class="tag">HAP · Basic</span><span class="tag">HVAC Ducting</span><span class="tag">CHW Piping</span><span class="tag">Equipment Layouts</span><span class="tag">Technical Coordination</span><span class="tag">Material Quantification</span>
+</div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Career history</div><h2>Professional Experience</h2><p class="intro">A summary of roles across engineering, site activities and HVAC design support.</p></div>
+<div class="timeline">
+<div class="role"><h3>HVAC Designer — Sync Energy Solution Private Limited</h3><div class="meta">2025 – Present · Oil &amp; Gas</div><p>HVAC design and drafting support, including ducting and piping layouts, equipment / plant room arrangements, drawing revisions and project coordination.</p></div>
+<div class="role"><h3>Site Coordination &amp; Design Engineer — Tracklogico Air System LLP</h3><div class="meta">2023 – 2024</div><p>Supported HVAC design deliverables and site coordination activities.</p></div>
+<div class="role"><h3>Site Engineer / Design Engineer — Airtech India</h3><div class="meta">2022 – 2023</div><p>Worked on HVAC site engineering and design-related activities.</p></div>
+<div class="role"><h3>Supervisor — NLC Construction</h3><div class="meta">2019 – 2022</div><p>Construction supervision and site-related coordination.</p></div>
+<div class="role"><h3>Apprentice — Hyundai Motor</h3><div class="meta">2016 – 2019</div><p>Automobile industry apprenticeship experience.</p></div>
+</div>
+</div></section>
+
+<section id="projects" style="background:#fff"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Project exposure</div><h2>Selected Project Sectors</h2><p class="intro">Representative project environments; client and project names can be added when approved for public sharing.</p></div>
+<div class="grid">
+<div class="card project"><div class="type">Sector 01</div><h3>Oil &amp; Gas</h3><p>HVAC layouts, ducting and piping drawings, equipment coordination and engineering updates.</p></div>
+<div class="card project"><div class="type">Sector 02</div><h3>Industrial</h3><p>HVAC drawing support, equipment arrangements and coordination with related disciplines.</p></div>
+<div class="card project"><div class="type">Sector 03</div><h3>Commercial &amp; Residential</h3><p>HVAC design and drafting exposure across building services environments.</p></div>
+</div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<div class="eyebrow" style="color:#8fe6f2">Get in touch</div><h2>Let’s Discuss an Opportunity</h2>
+<p class="intro">For HVAC Design Engineer / HVAC Designer opportunities, project collaboration or professional enquiries, please contact me.</p>
+<div class="contact-grid">
+<div class="contact-item"><span>Email</span><strong><a href="mailto:davidhenson04@gmail.com">davidhenson04@gmail.com</a></strong></div>
+<div class="contact-item"><span>Phone / WhatsApp</span><strong><a href="tel:+919087259486">+91 9087259486</a></strong></div>
+<div class="contact-item"><span>LinkedIn</span><strong><a href="https://www.linkedin.com/in/david-henson-226a86182" target="_blank" rel="noopener">linkedin.com/in/david-henson-226a86182</a></strong></div>
+<div class="contact-item"><span>Location</span><strong>India · Open to Middle East opportunities</strong></div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 David Henson · HVAC Design Engineer Portfolio</div></footer>
+</body></html>
